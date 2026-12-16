@@ -1,0 +1,15 @@
+*.rom
+!samples/3070ti-120W-GU603ZW.rom
+!samples/3070ti-150W-GX650RW.rom
+*.exe
+*.dll
+*.bin
+*.efi
+*.zip
+*.log
+*.dmp
+*.reg
+*.patch
+*.diff
+node_modules/
+.DS_Store
